@@ -5,3 +5,8 @@ we are using sockets which are a kind of a live way of communicating between dif
 we are gonna have socket server, which runs on flask server
 we are  gonna have clients/servers which are gonna connect to the server
 
+when we submit our forms we are sending a dictionary of key value pairs to server
+when we press any buttons only key with the name of the button will  be sent
+
+
+initialize socketio = SocketIO(app, manage_session=False) like this, Flask 3
